@@ -1,0 +1,19 @@
+﻿# Секреты (реальные пароли и токены)
+/config/config.php
+/config/config.local.php
+.env
+.env.*
+!.env.example
+
+# Локальные базы
+*.db
+*.sqlite
+*.sqlite3
+
+# Логи и мусор
+*.log
+.vs/
+vendor/
+
+# Бэкапы старых версий API
+/backup_before_mysql/

@@ -1,0 +1,239 @@
+{
+    "result": "PASS_WITH_POST_MIGRATION_CHANGES",
+    "post_migration_events": [
+        {
+            "id": 27,
+            "product_id": 22,
+            "event_type": "view",
+            "created_at": "2026-11-26 13:58:15"
+        },
+        {
+            "id": 28,
+            "product_id": 22,
+            "event_type": "view",
+            "created_at": "2026-11-26 13:58:39"
+        },
+        {
+            "id": 29,
+            "product_id": 22,
+            "event_type": "view",
+            "created_at": "2026-11-26 14:01:12"
+        },
+        {
+            "id": 30,
+            "product_id": 22,
+            "event_type": "view",
+            "created_at": "2026-11-26 14:01:55"
+        },
+        {
+            "id": 31,
+            "product_id": 22,
+            "event_type": "view",
+            "created_at": "2026-11-26 14:02:02"
+        }
+    ],
+    "post_migration_admin_changes": [
+        {
+            "user_id": 1,
+            "field": "is_admin",
+            "original_value": 0,
+            "current_value": 1
+        },
+        {
+            "user_id": 1,
+            "field": "role_id",
+            "original_value": 3,
+            "current_value": 1
+        }
+    ],
+    "epsilon": 1.0e-6,
+    "tables": {
+        "roles": {
+            "sqlite_rows": 3,
+            "mysql_rows": 3,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "categories": {
+            "sqlite_rows": 8,
+            "mysql_rows": 8,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "customer_groups": {
+            "sqlite_rows": 4,
+            "mysql_rows": 4,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "preferences": {
+            "sqlite_rows": 12,
+            "mysql_rows": 12,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "subcategories": {
+            "sqlite_rows": 24,
+            "mysql_rows": 24,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "users": {
+            "sqlite_rows": 10,
+            "mysql_rows": 10,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [
+                {
+                    "user_id": 1,
+                    "field": "is_admin",
+                    "original_value": 0,
+                    "current_value": 1
+                },
+                {
+                    "user_id": 1,
+                    "field": "role_id",
+                    "original_value": 3,
+                    "current_value": 1
+                }
+            ],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "products": {
+            "sqlite_rows": 200,
+            "mysql_rows": 200,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "cart_items": {
+            "sqlite_rows": 1,
+            "mysql_rows": 1,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "group_categories": {
+            "sqlite_rows": 32,
+            "mysql_rows": 32,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "group_preferences": {
+            "sqlite_rows": 48,
+            "mysql_rows": 48,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "product_preferences": {
+            "sqlite_rows": 2400,
+            "mysql_rows": 2400,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "product_relations": {
+            "sqlite_rows": 1162,
+            "mysql_rows": 1162,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "user_events": {
+            "sqlite_rows": 26,
+            "mysql_rows": 31,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 5,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        },
+        "user_preferences": {
+            "sqlite_rows": 120,
+            "mysql_rows": 120,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "post_migration_additions": 0,
+            "post_migration_admin_changes": [],
+            "field_mismatches": 0,
+            "structure_errors": 0,
+            "details": [],
+            "status": "PASS"
+        }
+    },
+    "total_missing_keys": 0,
+    "total_extra_keys": 0,
+    "total_field_mismatches": 0,
+    "total_structure_errors": 0,
+    "foreign_key_violations": 0,
+    "note": "Таблица messages создана после миграции и отсутствует в исходной SQLite."
+}
